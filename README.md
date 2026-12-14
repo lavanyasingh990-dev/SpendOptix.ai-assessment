@@ -4,7 +4,7 @@
 - `SpendOptix_Assessment_Response.docx`: concise assessment response.
 - `cleaned_inventory.csv`: conservative cleaned view of all 16 source rows.
 - `audience_split_review.csv`: audience split checks for the TV9 Hindi example.
-- `clean_inventory.py`: reproducible script that writes the cleaned inventory CSV.
+- `SpendOptix_Clean_Inventory.ipynb`: reproducible script that writes the cleaned inventory CSV.
 
 ## Important assumptions
 - Publisher group names are provisional identity hypotheses, not confirmed ownership.
@@ -15,4 +15,4 @@
 - The sample does not contain per-property Uttar Pradesh reach or female 25–34 splits; therefore it cannot support a definitive campaign shortlist.
 
 ## Run
-`python clean_inventory.py`
+`SpendOptix_Clean_Inventory.ipynb`
